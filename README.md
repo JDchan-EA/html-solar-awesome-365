@@ -6,7 +6,7 @@ A self-contained, single-file HTML prototype of the Solar Awesome 365 screens.
 - `public/index.html` – the prototype (all pages, styles and scripts are inlined; fonts load from Google Fonts).
 
 ## Run locally
-Open `public/index.html` in a browser, or run `netlify dev` and visit the local URL.
+Open `public/index.html` in a browser.
 
 ## Updating
 Replace `public/index.html` with a new export of the prototype and deploy.
